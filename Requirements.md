@@ -22,7 +22,7 @@ To use PDFtoTXT, you first need to install the PyMuPDF and PyTesseract libraries
 
 1. The system will be able to process a PDF with up to 100 pages in less than 5 minutes.
 
-## Constraints
+### Constraints
 
 1. The system will only work with scanned documents in PDF format.
 1. The system will only work with documents that contain images to scan.
